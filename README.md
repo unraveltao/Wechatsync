@@ -1,5 +1,7 @@
 # 文章同步助手 (Wechatsync)
 
+> 本 Fork 已结束独立开发，保留已验证的草稿幂等补丁并跟随上游。恢复与维护说明见 [ARCHIVE.md](ARCHIVE.md)。
+
 ![](https://img.shields.io/github/v/release/wechatsync/Wechatsync.svg)
 ![](https://img.shields.io/github/last-commit/wechatsync/Wechatsync)
 ![](https://img.shields.io/github/issues/wechatsync/Wechatsync)
